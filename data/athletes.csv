@@ -1,0 +1,11 @@
+id,name,age,sport,team,ranking,score,stats
+1,Arjun Sharma,24,Cricket,Mumbai Warriors,1,95.5,"Runs:2340,Wickets:12,SR:142.5"
+2,Priya Nair,22,Badminton,Hyderabad Hawks,2,91.75,"Wins:34,Losses:5,MatchScore:88"
+3,Rohit Verma,27,Football,Delhi Dynamos,3,88.4,"Goals:18,Assists:9,PassAcc:87%"
+4,Sneha Patel,25,Athletics,Chennai Runners,4,86.2,"100m:11.2s,200m:23.1s,LongJump:6.8m"
+5,Vikram Reddy,29,Cricket,Mumbai Warriors,5,84.9,"Runs:1890,Wickets:22,SR:128.3"
+6,Ananya Krishnan,23,Tennis,Kolkata Kings,6,83.6,"Aces:145,WinPct:78,RankPts:3200"
+7,Manish Tiwari,26,Swimming,Pune Pacers,7,82.1,"100mFree:49.8s,200mFree:1m46s,Medals:5"
+8,Divya Mehta,21,Gymnastics,Bangalore Bears,8,80.5,"Balance:9.2,Floor:8.8,Overall:89.5"
+9,Suresh Iyer,30,Football,Delhi Dynamos,9,79.3,"Goals:11,Assists:14,Tackles:87"
+10,Shubman Gill,26,Cricket,RR,1,89.0,95
