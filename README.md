@@ -1,67 +1,74 @@
-# 🏆 Sports Analytics
 
-A data-driven sports analytics project that uses **Java, Data Analysis, Statistics, and Machine Learning** to analyze player and team performance and extract meaningful insights from sports data.
+# Sports Analytics System
 
-## 📌 Overview
+A Java-based academic project focused on organising, processing and analysing sports data using data structures and algorithms.
 
-Sports Analytics uses historical sports data to understand player performance, compare teams, identify trends, and support data-driven decision-making.
+## Overview
 
-This project performs:
+The Sports Analytics System explores how computational techniques can be applied to sports-related information to support performance analysis, comparison and data-driven decision-making.
 
-- 📊 Exploratory Data Analysis (EDA)
-- 📈 Player performance analysis
-- 🏆 Team performance analysis
-- 🔍 Statistical analysis
-- 🤖 Machine Learning
-- 📉 Data visualization
-- 🎯 Performance prediction
+## Key Features
 
----
+- Sports data processing using CSV files
+- Player and team performance analysis
+- Sorting and searching techniques
+- Graph-based analysis
+- Shortest-path algorithms
+- Greedy algorithms and dynamic programming
+- Tree-based data structures
+- Authentication and database modules
 
-## ✨ Features
+## Technologies Used
 
-- Analyze player performance across matches
-- Compare players using statistical metrics
-- Analyze team performance
-- Identify trends and patterns
-- Visualize sports statistics
-- Predict match/performance outcomes using Machine Learning
-- Identify important factors affecting performance
+- Java
+- Data Structures and Algorithms (DSA)
+- CSV File Handling
+- Eclipse IDE
+- Git and GitHub
 
----
-
-## 🛠️ Tech Stack
-
-| Technology | Purpose |
-|------------|---------|
-| Python | Core Programming |
-| Pandas | Data Processing |
-| NumPy | Numerical Computation |
-| Matplotlib | Data Visualization |
-| Seaborn | Statistical Visualization |
-| Scikit-learn | Machine Learning |
-| Jupyter Notebook | Data Analysis |
-
----
-
-## 📂 Project Structure
+## Project Structure
 
 ```text
-Sports-Analytics/
-│
+SportsAnalytics/
 ├── data/
-│   └── sports_dataset.csv
-│
-├── notebooks/
-│   └── sports_analysis.ipynb
-│
-├── src/
-│   ├── data_preprocessing.py
-│   ├── analysis.py
-│   └── model.py
-│
-├── visualizations/
-│   └── charts/
-│
-├── requirements.txt
+├── src/sportsanalytics/
+│   ├── auth/
+│   ├── csv/
+│   ├── db/
+│   ├── graphs/
+│   ├── greedydp/
+│   ├── main/
+│   ├── model/
+│   ├── multiway/
+│   ├── shortestpath/
+│   ├── sorting/
+│   └── trees/
+├── bin/
 └── README.md
+```
+
+## Getting Started
+
+1. Clone the repository:
+
+   ```bash
+   git clone https://github.com/Jahnavi277/SportsAnalytics.git
+   ```
+
+2. Open Eclipse IDE.
+3. Import the repository as an existing Java project.
+4. Locate the main class in the `sportsanalytics.main` package.
+5. Run the application.
+
+## Learning Outcomes
+
+- Practical application of data structures and algorithms.
+- Organisation and analysis of structured data.
+- Analytical thinking and problem-solving.
+- Understanding real-world applications of computational techniques.
+
+## Author
+
+Nalamati Jahnavi
+
+[GitHub Profile](https://github.com/Jahnavi277)
