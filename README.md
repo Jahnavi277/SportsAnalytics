@@ -1,6 +1,6 @@
 # 🏆 Sports Analytics
 
-A data-driven sports analytics project that uses **Python, Data Analysis, Statistics, and Machine Learning** to analyze player and team performance and extract meaningful insights from sports data.
+A data-driven sports analytics project that uses **Java, Data Analysis, Statistics, and Machine Learning** to analyze player and team performance and extract meaningful insights from sports data.
 
 ## 📌 Overview
 
